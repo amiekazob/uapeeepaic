@@ -15,10 +15,10 @@ import { generateMetadata as generateSEOMetadata } from '@/lib/seo'
 import { Metadata } from 'next'
 
 export const metadata: Metadata = generateSEOMetadata({
-  title: 'Home',
-  description: 'Welcome to the Department of Electrical and Electronic Engineering at University of Asia Pacific. Discover our cutting-edge programs, world-class faculty, and innovative education in electrical and electronic engineering.',
-  keywords: 'UAP EEE, electrical engineering home, electronic engineering Bangladesh, engineering education, UAP department, electrical engineering programs',
-  url: 'https://uap-eee.edu.bd',
+  title: 'Programming and AI Club - UAP EEE Department',
+  description: 'Welcome to the Programming and AI Club at UAP EEE Department. Join us to learn programming, artificial intelligence, participate in tech events, competitions, and build innovative projects with like-minded students.',
+  keywords: 'Programming and AI Club UAP EEE, UAP EEE Programming Club, UAP AI Club, Programming & AI Society UAP, EEE Department Programming Club UAP, AI and Programming Society UAP, University of Asia Pacific AI Club, UAP EEE Student Club, How to join Programming and AI Club UAP EEE, Best AI and programming club for UAP EEE students, Student clubs for programming and AI at UAP, UAP EEE programming competitions and AI workshops, Events by Programming and AI Club UAP, Coding club UAP, AI projects UAP students, Programming tutorials UAP EEE, Student tech community UAP, Machine learning club UAP, Programming and AI club Dhaka, AI student club Bangladesh, UAP student programming club Dhaka, Programming & AI Club UAP, UAP EEE tech club, PAI Club UAP, UAP EEE, electrical engineering home, electronic engineering Bangladesh, engineering education, UAP department, electrical engineering programs',
+  url: 'https://uapeeepaic.com',
   image: '/og-image.svg'
 })
 

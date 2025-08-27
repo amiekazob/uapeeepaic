@@ -27,6 +27,7 @@ export async function generateMetadata({ params }: LayoutProps): Promise<Metadat
       event.title,
       'University of Asia Pacific',
       'Electrical and Electronic Engineering',
+      'Programming and AI Club UAP EEE',
       ...event.highlights || []
     ],
     openGraph: {
@@ -34,19 +35,26 @@ export async function generateMetadata({ params }: LayoutProps): Promise<Metadat
       description: event.description,
       type: 'article',
       publishedTime: event.date,
+      url: `https://uapeeepaic.com/past-events/${params.slug}`,
       images: event.images.length > 0 ? [{
         url: event.images[0],
         width: 1200,
         height: 630,
         alt: event.title
       }] : [],
-      siteName: 'EEE UAP'
+      siteName: 'Programming and AI Club UAP EEE',
+      locale: 'en_US'
     },
     twitter: {
       card: 'summary_large_image',
       title: `${event.title} | Past Events | EEE UAP`,
       description: event.description,
-      images: event.images.length > 0 ? [event.images[0]] : []
+      images: event.images.length > 0 ? [event.images[0]] : [],
+      creator: '@uapeee',
+      site: '@uapeee'
+    },
+    alternates: {
+      canonical: `https://uapeeepaic.com/past-events/${params.slug}`
     }
   }
 }

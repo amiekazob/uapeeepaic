@@ -1,0 +1,21 @@
+{
+  "name": "Programming and AI Club - UAP EEE Department",
+  "short_name": "PAI Club UAP",
+  "description": "Official website of the Programming and AI Club at UAP EEE Department",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

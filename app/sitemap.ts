@@ -4,7 +4,7 @@ import { events } from '@/lib/events-data'
 import { PastEventsData } from '@/lib/past-events-data'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://uap-eee.edu.bd'
+  const baseUrl = 'https://uapeeepaic.com'
   
   // Static pages
   const staticPages = [

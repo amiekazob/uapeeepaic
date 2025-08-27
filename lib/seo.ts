@@ -23,15 +23,24 @@ export function generateMetadata({
       title,
       description,
       url,
-      images: image ? [{ url: image }] : undefined,
-      type: 'website',
-      siteName: 'UAP EEE Department'
+      images: image ? [{ 
+        url: image,
+        width: 1200,
+        height: 630,
+        alt: title
+      }] : undefined,
+      type: 'article',
+      siteName: 'UAP EEE Department',
+      locale: 'en_US',
+      publishedTime: new Date().toISOString(),
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
-      images: image ? [image] : undefined
+      images: image ? [image] : undefined,
+      creator: '@uapeee',
+      site: '@uapeee'
     },
     alternates: {
       canonical: url
@@ -61,11 +70,11 @@ export function generateOrganizationSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: 'Department of Electrical and Electronic Engineering - University of Asia Pacific',
-    alternateName: 'UAP EEE Department',
-    url: 'https://uap-eee.edu.bd',
-    logo: 'https://uap-eee.edu.bd/logo.png',
-    description: 'Leading department in electrical and electronic engineering education and academics at University of Asia Pacific',
+    name: 'Programming and AI Club - Department of Electrical and Electronic Engineering - University of Asia Pacific',
+    alternateName: 'UAP EEE Programming and AI Club',
+    url: 'https://uapeeepaic.com',
+    logo: 'https://uapeeepaic.com/images/logo.png',
+    description: 'Student club focused on programming, artificial intelligence, and technology at the Department of Electrical and Electronic Engineering, University of Asia Pacific',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'House # 73, Road # 5A',
@@ -84,16 +93,17 @@ export function generateOrganizationSchema() {
       'https://www.linkedin.com/school/university-of-asia-pacific',
       'https://twitter.com/uapeee'
     ],
-    foundingDate: '1996',
-    numberOfEmployees: '50-100',
+    foundingDate: '2023',
+    numberOfEmployees: '10-50',
     areaServed: 'Bangladesh',
     knowsAbout: [
-      'Electrical Engineering',
-      'Electronic Engineering',
-      'Power Systems',
-      'Telecommunications',
-      'Control Systems',
-      'Signal Processing'
+      'Programming',
+      'Artificial Intelligence',
+      'Machine Learning',
+      'Web Development',
+      'Mobile App Development',
+      'Competitive Programming',
+      'Software Engineering'
     ]
   }
 }

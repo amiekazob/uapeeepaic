@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
+
+User-agent: Googlebot
+Disallow: /admin/
+Disallow: /private/
+
+Sitemap: https://uapeeepaic.com/sitemap.xml

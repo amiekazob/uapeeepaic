@@ -214,7 +214,7 @@ export class SocialMediaAPI {
   }): ShareContent {
     const baseUrl = typeof window !== 'undefined' 
       ? `${window.location.protocol}//${window.location.host}`
-      : 'https://eee-uap.edu.bd'
+      : 'https://uapeeepaic.com'
     
     return {
       url: `${baseUrl}${news.link}`,

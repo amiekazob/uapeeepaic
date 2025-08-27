@@ -5,7 +5,9 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "export": "next build && next export",
     "start": "next start",
+    "start-server": "node server.js",
     "lint": "next lint",
     "analyze": "ANALYZE=true npm run build",
     "perf-check": "node scripts/performance-check.js",
@@ -13,6 +15,7 @@
     "dev-perf": "npm run perf-check && npm run dev"
   },
   "dependencies": {
+    "express": "^4.18.2",
     "@hookform/resolvers": "^3.9.1",
     "@radix-ui/react-accordion": "1.2.2",
     "@radix-ui/react-alert-dialog": "1.1.4",

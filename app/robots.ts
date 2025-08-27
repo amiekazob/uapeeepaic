@@ -14,6 +14,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/private/', '/admin/'],
       },
     ],
-    sitemap: 'https://uap-eee.edu.bd/sitemap.xml',
+    sitemap: 'https://uapeeepaic.com/sitemap.xml',
   }
 }
